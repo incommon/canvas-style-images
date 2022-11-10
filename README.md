@@ -8,17 +8,17 @@ Images included in this collection:
 
 | File name | Description |
 | --- | --- |
-| [Incommon2x.png](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/Incommon2x.png?raw=true) | InCommon Logo <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/Incommon2x.png?raw=true" width=100% alt="InCommon Logo" /> |
-| [Murtha_Erin.jpeg](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/Murtha_Erin.jpeg?raw=true) | Erin Murtha Headshot <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/Murtha_Erin.jpeg?raw=true" width=100% alt="Erin Murtha Headshot" /> |
-| [paglione-square.jpeg](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/paglione-square.jpeg?raw=true) | Screenshot of the Systems of Record list. <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/paglione-square.jpeg?raw=true" width=100% alt="Laura Paglione Headshot" /> |
-| [unicon.jpeg](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/unicon.jpeg?raw=true) | Unicon Logo <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/unicon.jpeg?raw=true" width=100% alt="Unicon Logo" /> |
+| [Incommon2x.png](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/Incommon2x.png?raw=true) | InCommon Logo <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/Incommon2x.png?raw=true" max-width=100% alt="InCommon Logo" /> |
+| [Murtha_Erin.jpeg](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/Murtha_Erin.jpeg?raw=true) | Erin Murtha Headshot <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/Murtha_Erin.jpeg?raw=true" max-width=100% alt="Erin Murtha Headshot" /> |
+| [paglione-square.jpeg](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/paglione-square.jpeg?raw=true) | Screenshot of the Systems of Record list. <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/paglione-square.jpeg?raw=true" max-width=100% alt="Laura Paglione Headshot" /> |
+| [unicon.jpeg](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/unicon.jpeg?raw=true) | Unicon Logo <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/people-logos/unicon.jpeg?raw=true" max-width=100% alt="Unicon Logo" /> |
 
 ## Icons
 
 | File name | Description |
 | --- | --- |
-| [icon-cogs-duo-4x.png](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/icons/icon-cogs-duo-4x.jpeg?raw=true) | Cogs icon <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/icons/icon-cogs-duo-4x.png?raw=true" width=100% alt="Cogs icon" /> |
-| [icon-window-restore-duo-4x.png](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/icons/icon-window-restore-duo-4x.png?raw=true) | Restore window icon <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/icons/icon-window-restore-duo-4x.jpeg?raw=true" width=100% alt="Restore window icon" /> |
+| [icon-cogs-duo-4x.png](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/icons/icon-cogs-duo-4x.png?raw=true) | Cogs icon <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/icons/icon-cogs-duo-4x.png?raw=true" max-width=100% alt="Cogs icon" /> |
+| [icon-window-restore-duo-4x.png](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/icons/icon-window-restore-duo-4x.png?raw=true) | Restore window icon <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/icons/icon-window-restore-duo-4x.png?raw=true" max-width=100% alt="Restore window icon" /> |
 
 ## Page Styles
 
@@ -32,9 +32,5 @@ Images included in this collection:
 
 | File name | Description |
 | --- | --- |
-| [block-home-header.png](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/design-elements/block-home-header.png?raw=true) | Image of Home Header Block <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/design-elements/block-home-header.png?raw=true" width=100% alt="Image of Home Header Block" /> |
-| [block-general-header.png](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/design-elements/block-general-header.png?raw=true) | Image of General Header Block <img 
-    src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/design-elements/block-general-header.png?raw=true" 
-    width=100%
-    height=100%
-    alt="Image of General Header Block" /> |
+| [block-home-header.png](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/design-elements/block-home-header.png?raw=true) | Image of Home Header Block <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/design-elements/block-home-header.png?raw=true" max-width=100% alt="Image of Home Header Block" /> |
+| [block-general-header.png](https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/design-elements/block-general-header.png?raw=true) | Image of General Header Block <img src="https://github.internet2.edu/InCommon-Training/canvas-style-images/blob/main/design-elements/block-general-header.png?raw=true" max-width=100% alt="Image of General Header Block" /> |
